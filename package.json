@@ -1,0 +1,26 @@
+{
+  "name": "sistema-biblioteca",
+  "version": "1.0.0",
+  "description": "Sistema de gerenciamento de empréstimos de livros com Node.js, Express, MySQL, Swagger e frontend HTML/CSS/JS.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "biblioteca",
+    "nodejs",
+    "express",
+    "mysql",
+    "swagger"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.22.2",
+    "mysql2": "^3.9.2",
+    "swagger-ui-express": "^5.0.0"
+  }
+}

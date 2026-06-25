@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biblioteca | Acesso</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="login">
+  <main class="auth-layout">
+    <section class="brand-panel">
+      <p class="eyebrow">Sistema de Biblioteca</p>
+      <h1>Controle de livros, leitores e devoluções em um só painel.</h1>
+      <p>Entre como bibliotecário para gerenciar acervo e empréstimos, ou como leitor para solicitar livros disponíveis.</p>
+    </section>
+
+    <section class="auth-grid" aria-label="Acesso ao sistema">
+      <form id="loginForm" class="panel form-panel">
+        <div class="panel-heading">
+          <h2>Login</h2>
+          <p>Acesse com email e senha.</p>
+        </div>
+        <label>
+          Email
+          <input type="email" name="email" required autocomplete="email">
+        </label>
+        <label>
+          Senha
+          <input type="password" name="senha" required autocomplete="current-password">
+        </label>
+        <button type="submit">Entrar</button>
+        <p id="loginMessage" class="message" role="status"></p>
+      </form>
+
+      <form id="registerForm" class="panel form-panel">
+        <div class="panel-heading">
+          <h2>Cadastro</h2>
+          <p>Crie uma conta de leitor ou bibliotecário.</p>
+        </div>
+        <label>
+          Nome
+          <input type="text" name="nome" required autocomplete="name">
+        </label>
+        <label>
+          Email
+          <input type="email" name="email" required autocomplete="email">
+        </label>
+        <label>
+          Senha
+          <input type="password" name="senha" required autocomplete="new-password">
+        </label>
+        <label>
+          Perfil
+          <select name="perfil" required>
+            <option value="leitor">Leitor</option>
+            <option value="bibliotecario">Bibliotecário</option>
+          </select>
+        </label>
+        <button type="submit">Cadastrar</button>
+        <p id="registerMessage" class="message" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biblioteca | Bibliotecário</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="bibliotecario">
+  <header class="topbar">
+    <div>
+      <p class="eyebrow">Painel</p>
+      <h1>Bibliotecário</h1>
+    </div>
+    <div class="session">
+      <span id="userName"></span>
+      <button type="button" class="secondary" data-logout>Sair</button>
+    </div>
+  </header>
+
+  <main class="dashboard">
+    <section class="panel form-panel">
+      <div class="panel-heading">
+        <h2 id="bookFormTitle">Cadastrar livro</h2>
+        <p>Inclua novos títulos ou edite registros existentes.</p>
+      </div>
+      <form id="bookForm" class="book-form">
+        <input type="hidden" name="id">
+        <label>
+          Título
+          <input type="text" name="titulo" required>
+        </label>
+        <label>
+          Autor
+          <input type="text" name="autor" required>
+        </label>
+        <label>
+          Ano
+          <input type="number" name="ano_publicacao" min="0">
+        </label>
+        <label>
+          Quantidade
+          <input type="number" name="quantidade_disponivel" min="0" required>
+        </label>
+        <div class="actions">
+          <button type="submit">Salvar livro</button>
+          <button type="button" class="secondary" id="cancelBookEdit" hidden>Cancelar edição</button>
+        </div>
+      </form>
+      <p id="bookMessage" class="message" role="status"></p>
+    </section>
+
+    <section class="panel table-panel">
+      <div class="panel-heading row-heading">
+        <div>
+          <h2>Acervo</h2>
+          <p>Livros cadastrados no sistema.</p>
+        </div>
+        <button type="button" class="secondary" id="reloadBooks">Atualizar</button>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Título</th>
+              <th>Autor</th>
+              <th>Ano</th>
+              <th>Disponíveis</th>
+              <th>Ações</th>
+            </tr>
+          </thead>
+          <tbody id="booksTable"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel table-panel full-width">
+      <div class="panel-heading row-heading">
+        <div>
+          <h2>Empréstimos</h2>
+          <p>Acompanhe pendências e aprove devoluções.</p>
+        </div>
+        <button type="button" class="secondary" id="reloadLoans">Atualizar</button>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Leitor</th>
+              <th>Livro</th>
+              <th>Empréstimo</th>
+              <th>Prevista</th>
+              <th>Status</th>
+              <th>Ação</th>
+            </tr>
+          </thead>
+          <tbody id="loansTable"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

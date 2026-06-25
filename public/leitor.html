@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biblioteca | Leitor</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="leitor">
+  <header class="topbar">
+    <div>
+      <p class="eyebrow">Painel</p>
+      <h1>Leitor</h1>
+    </div>
+    <div class="session">
+      <span id="userName"></span>
+      <button type="button" class="secondary" data-logout>Sair</button>
+    </div>
+  </header>
+
+  <main class="dashboard reader-dashboard">
+    <section class="panel table-panel">
+      <div class="panel-heading row-heading">
+        <div>
+          <h2>Livros disponíveis</h2>
+          <p>Solicite empréstimos dos títulos com estoque.</p>
+        </div>
+        <button type="button" class="secondary" id="reloadBooks">Atualizar</button>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Título</th>
+              <th>Autor</th>
+              <th>Ano</th>
+              <th>Disponíveis</th>
+              <th>Ação</th>
+            </tr>
+          </thead>
+          <tbody id="availableBooksTable"></tbody>
+        </table>
+      </div>
+      <p id="loanMessage" class="message" role="status"></p>
+    </section>
+
+    <section class="panel table-panel">
+      <div class="panel-heading row-heading">
+        <div>
+          <h2>Meus empréstimos</h2>
+          <p>Status e datas previstas dos seus livros.</p>
+        </div>
+        <button type="button" class="secondary" id="reloadMyLoans">Atualizar</button>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Livro</th>
+              <th>Autor</th>
+              <th>Empréstimo</th>
+              <th>Prevista</th>
+              <th>Status</th>
+              <th>Ação</th>
+            </tr>
+          </thead>
+          <tbody id="myLoansTable"></tbody>
+        </table>
+      </div>
+      <p id="returnMessage" class="message" role="status"></p>
+    </section>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
